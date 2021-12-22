@@ -1,2 +1,4 @@
 
 platform/themes/flex-home/views/headerTest.blade.php
+config.bat
+node_modules
